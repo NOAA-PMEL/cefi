@@ -12,11 +12,13 @@ import zarr
 import os
 import re
 import json
+import os
 
 app = Dash(__name__,)
 server = app.server
 
-client = Client()
+ARRAYLAKE_API_KEY = os.getenv("ARRAYLAKE_TOKEN")
+client = Client(token=ARRAYLAKE_API_KEY)
 client.login()
 org = 'NOAA-PMEL'
 
