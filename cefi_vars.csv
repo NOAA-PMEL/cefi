@@ -1,0 +1,557 @@
+Category,comment_category,cefi_variable
+"CMIP6/OMIP Table H1: scalar fields such as tracers, cell mass/volume, sea level, MLD… a.k.a., the primary ocean model variables",ocean_omip_h1,mlotstmax
+"CMIP6/OMIP Table H1: scalar fields such as tracers, cell mass/volume, sea level, MLD… a.k.a., the primary ocean model variables",ocean_omip_h1,mlotstmin
+"CMIP6/OMIP Table H1: scalar fields such as tracers, cell mass/volume, sea level, MLD… a.k.a., the primary ocean model variables",ocean_omip_h1,pbo
+"CMIP6/OMIP Table H1: scalar fields such as tracers, cell mass/volume, sea level, MLD… a.k.a., the primary ocean model variables",ocean_omip_h1,so
+"CMIP6/OMIP Table H1: scalar fields such as tracers, cell mass/volume, sea level, MLD… a.k.a., the primary ocean model variables",ocean_omip_h1,sob
+"CMIP6/OMIP Table H1: scalar fields such as tracers, cell mass/volume, sea level, MLD… a.k.a., the primary ocean model variables",ocean_omip_h1,sob
+"CMIP6/OMIP Table H1: scalar fields such as tracers, cell mass/volume, sea level, MLD… a.k.a., the primary ocean model variables",ocean_omip_h1,sos
+"CMIP6/OMIP Table H1: scalar fields such as tracers, cell mass/volume, sea level, MLD… a.k.a., the primary ocean model variables",ocean_omip_h1,sos
+"CMIP6/OMIP Table H1: scalar fields such as tracers, cell mass/volume, sea level, MLD… a.k.a., the primary ocean model variables",ocean_omip_h1,sossq
+"CMIP6/OMIP Table H1: scalar fields such as tracers, cell mass/volume, sea level, MLD… a.k.a., the primary ocean model variables",ocean_omip_h1,ssh
+"CMIP6/OMIP Table H1: scalar fields such as tracers, cell mass/volume, sea level, MLD… a.k.a., the primary ocean model variables",ocean_omip_h1,ssh
+"CMIP6/OMIP Table H1: scalar fields such as tracers, cell mass/volume, sea level, MLD… a.k.a., the primary ocean model variables",ocean_omip_h1,sshmax
+"CMIP6/OMIP Table H1: scalar fields such as tracers, cell mass/volume, sea level, MLD… a.k.a., the primary ocean model variables",ocean_omip_h1,sshmin
+"CMIP6/OMIP Table H1: scalar fields such as tracers, cell mass/volume, sea level, MLD… a.k.a., the primary ocean model variables",ocean_omip_h1,thetao
+"CMIP6/OMIP Table H1: scalar fields such as tracers, cell mass/volume, sea level, MLD… a.k.a., the primary ocean model variables",ocean_omip_h1,tob
+"CMIP6/OMIP Table H1: scalar fields such as tracers, cell mass/volume, sea level, MLD… a.k.a., the primary ocean model variables",ocean_omip_h1,tob
+"CMIP6/OMIP Table H1: scalar fields such as tracers, cell mass/volume, sea level, MLD… a.k.a., the primary ocean model variables",ocean_omip_h1,tob
+"CMIP6/OMIP Table H1: scalar fields such as tracers, cell mass/volume, sea level, MLD… a.k.a., the primary ocean model variables",ocean_omip_h1,tos
+"CMIP6/OMIP Table H1: scalar fields such as tracers, cell mass/volume, sea level, MLD… a.k.a., the primary ocean model variables",ocean_omip_h1,tos
+"CMIP6/OMIP Table H1: scalar fields such as tracers, cell mass/volume, sea level, MLD… a.k.a., the primary ocean model variables",ocean_omip_h1,tos
+"CMIP6/OMIP Table H1: scalar fields such as tracers, cell mass/volume, sea level, MLD… a.k.a., the primary ocean model variables",ocean_omip_h1,tossq
+"CMIP6/OMIP Table H1: scalar fields such as tracers, cell mass/volume, sea level, MLD… a.k.a., the primary ocean model variables",ocean_omip_h1,volcello
+"CMIP6/OMIP Table H1: scalar fields such as tracers, cell mass/volume, sea level, MLD… a.k.a., the primary ocean model variables",ocean_omip_h1,zos
+"CMIP6/OMIP Table H1: scalar fields such as tracers, cell mass/volume, sea level, MLD… a.k.a., the primary ocean model variables",ocean_omip_h1,zossq
+CMIP6/OMIP Table I1: components of vector fields,ocean_omip_i1,S_adx_2d
+CMIP6/OMIP Table I1: components of vector fields,ocean_omip_i1,S_ady_2d
+CMIP6/OMIP Table I1: components of vector fields,ocean_omip_i1,T_adx_2d
+CMIP6/OMIP Table I1: components of vector fields,ocean_omip_i1,T_ady_2d
+CMIP6/OMIP Table I1: components of vector fields,ocean_omip_i1,uhml
+CMIP6/OMIP Table I1: components of vector fields,ocean_omip_i1,umo
+CMIP6/OMIP Table I1: components of vector fields,ocean_omip_i1,uo
+CMIP6/OMIP Table I1: components of vector fields,ocean_omip_i1,vhml
+CMIP6/OMIP Table I1: components of vector fields,ocean_omip_i1,vmo
+CMIP6/OMIP Table I1: components of vector fields,ocean_omip_i1,vo
+"East/north-rotated versions of vector fields (calculated in CEFI post-processing, currently gridded only)",rotated,S_adx_2d_rotate
+"East/north-rotated versions of vector fields (calculated in CEFI post-processing, currently gridded only)",rotated,S_ady_2d_rotate
+"East/north-rotated versions of vector fields (calculated in CEFI post-processing, currently gridded only)",rotated,T_adx_2d_rotate
+"East/north-rotated versions of vector fields (calculated in CEFI post-processing, currently gridded only)",rotated,T_ady_2d_rotate
+"East/north-rotated versions of vector fields (calculated in CEFI post-processing, currently gridded only)",rotated,ssu_rotate
+"East/north-rotated versions of vector fields (calculated in CEFI post-processing, currently gridded only)",rotated,ssv_rotate
+"East/north-rotated versions of vector fields (calculated in CEFI post-processing, currently gridded only)",rotated,tauuo_rotate
+"East/north-rotated versions of vector fields (calculated in CEFI post-processing, currently gridded only)",rotated,tauvo_rotate
+"East/north-rotated versions of vector fields (calculated in CEFI post-processing, currently gridded only)",rotated,udml_restrat_rotate
+"East/north-rotated versions of vector fields (calculated in CEFI post-processing, currently gridded only)",rotated,uhml_rotate
+"East/north-rotated versions of vector fields (calculated in CEFI post-processing, currently gridded only)",rotated,uml_restrat_rotate
+"East/north-rotated versions of vector fields (calculated in CEFI post-processing, currently gridded only)",rotated,umo_2d_rotate
+"East/north-rotated versions of vector fields (calculated in CEFI post-processing, currently gridded only)",rotated,umo_rotate
+"East/north-rotated versions of vector fields (calculated in CEFI post-processing, currently gridded only)",rotated,uo_rotate
+"East/north-rotated versions of vector fields (calculated in CEFI post-processing, currently gridded only)",rotated,vdml_restrat_rotate
+"East/north-rotated versions of vector fields (calculated in CEFI post-processing, currently gridded only)",rotated,vhml_rotate
+"East/north-rotated versions of vector fields (calculated in CEFI post-processing, currently gridded only)",rotated,vml_restrat_rotate
+"East/north-rotated versions of vector fields (calculated in CEFI post-processing, currently gridded only)",rotated,vmo_2d_rotate
+"East/north-rotated versions of vector fields (calculated in CEFI post-processing, currently gridded only)",rotated,vmo_rotate
+"East/north-rotated versions of vector fields (calculated in CEFI post-processing, currently gridded only)",rotated,vo_rotate
+COBALT primary diagnostics (i.e. variables commonly used in COBALT validation and skill assessment),cobalt_diag,btm_co3_ion
+COBALT primary diagnostics (i.e. variables commonly used in COBALT validation and skill assessment),cobalt_diag,btm_co3_sol_arag
+COBALT primary diagnostics (i.e. variables commonly used in COBALT validation and skill assessment),cobalt_diag,btm_co3_sol_calc
+COBALT primary diagnostics (i.e. variables commonly used in COBALT validation and skill assessment),cobalt_diag,btm_htotal
+COBALT primary diagnostics (i.e. variables commonly used in COBALT validation and skill assessment),cobalt_diag,btm_o2
+COBALT primary diagnostics (i.e. variables commonly used in COBALT validation and skill assessment),cobalt_diag,mesozoo_200
+COBALT primary diagnostics (i.e. variables commonly used in COBALT validation and skill assessment),cobalt_diag,no3os
+COBALT primary diagnostics (i.e. variables commonly used in COBALT validation and skill assessment),cobalt_diag,pco2surf
+COBALT primary diagnostics (i.e. variables commonly used in COBALT validation and skill assessment),cobalt_diag,phos
+COBALT primary diagnostics (i.e. variables commonly used in COBALT validation and skill assessment),cobalt_daily_2d,chlos
+COBALT primary diagnostics (i.e. variables commonly used in COBALT validation and skill assessment),cobalt_daily_2d,phycos
+"COBALT integrated tracer variables (mostly over upper 100m, with a few exceptions to 200m)",cobalt_inttracer,don_100
+"COBALT integrated tracer variables (mostly over upper 100m, with a few exceptions to 200m)",cobalt_inttracer,dp_fac
+"COBALT integrated tracer variables (mostly over upper 100m, with a few exceptions to 200m)",cobalt_inttracer,mesozoo_200
+"COBALT integrated tracer variables (mostly over upper 100m, with a few exceptions to 200m)",cobalt_inttracer,nbact_100
+"COBALT integrated tracer variables (mostly over upper 100m, with a few exceptions to 200m)",cobalt_inttracer,ndet_100
+"COBALT integrated tracer variables (mostly over upper 100m, with a few exceptions to 200m)",cobalt_inttracer,ndi_100
+"COBALT integrated tracer variables (mostly over upper 100m, with a few exceptions to 200m)",cobalt_inttracer,nlgp_100
+"COBALT integrated tracer variables (mostly over upper 100m, with a few exceptions to 200m)",cobalt_inttracer,nlgz_100
+"COBALT integrated tracer variables (mostly over upper 100m, with a few exceptions to 200m)",cobalt_inttracer,nmdp_100
+"COBALT integrated tracer variables (mostly over upper 100m, with a few exceptions to 200m)",cobalt_inttracer,nmdz_100
+"COBALT integrated tracer variables (mostly over upper 100m, with a few exceptions to 200m)",cobalt_inttracer,nsmp_100
+"COBALT integrated tracer variables (mostly over upper 100m, with a few exceptions to 200m)",cobalt_inttracer,nsmz_100
+"COBALT integrated tracer variables (mostly over upper 100m, with a few exceptions to 200m)",cobalt_inttracer,silgp_100
+"COBALT integrated tracer variables (mostly over upper 100m, with a few exceptions to 200m)",cobalt_inttracer,simdp_100
+Ice-related variables,ice_monthly,ALB
+Ice-related variables,ice_monthly,BHEAT
+Ice-related variables,ice_monthly,BMELT
+Ice-related variables,ice_monthly,BSNK
+Ice-related variables,ice_monthly,CN
+Ice-related variables,ice_monthly,E2MELT
+Ice-related variables,ice_monthly,EXT
+Ice-related variables,ice_monthly,EXT_MAX
+Ice-related variables,ice_monthly,EXT_MIN
+Ice-related variables,ice_monthly,FA_X
+Ice-related variables,ice_monthly,FA_Y
+Ice-related variables,ice_monthly,FI_X
+Ice-related variables,ice_monthly,FI_Y
+Ice-related variables,ice_monthly,FRAZIL
+Ice-related variables,ice_monthly,IX_TRANS
+Ice-related variables,ice_monthly,IY_TRANS
+Ice-related variables,ice_monthly,LSNK
+Ice-related variables,ice_monthly,LSRC
+Ice-related variables,ice_monthly,MIB
+Ice-related variables,ice_monthly,RAIN
+Ice-related variables,ice_monthly,SALTF
+Ice-related variables,ice_monthly,SN2IC
+Ice-related variables,ice_monthly,SNOWFL
+Ice-related variables,ice_monthly,STRENGTH_hf
+Ice-related variables,ice_monthly,T1
+Ice-related variables,ice_monthly,T2
+Ice-related variables,ice_monthly,T3
+Ice-related variables,ice_monthly,T4
+Ice-related variables,ice_monthly,TMELT
+Ice-related variables,ice_monthly,TSN
+Ice-related variables,ice_monthly,XPRT
+Ice-related variables,ice_monthly,siconc
+Ice-related variables,ice_monthly,simass
+Ice-related variables,ice_monthly,sisnconc
+Ice-related variables,ice_monthly,sisnmass
+Ice-related variables,ice_monthly,sisnthick
+Ice-related variables,ice_monthly,sispeed
+Ice-related variables,ice_monthly,sitemptop
+Ice-related variables,ice_monthly,sithick
+Ice-related variables,ice_monthly,sitimefrac
+Ice-related variables,ice_monthly,siu
+Ice-related variables,ice_monthly,siv
+Ice-related variables,ice_monthly,sivol
+Ocean variables (in addition to those in OMIP tables),ocean_daily,ssu
+Ocean variables (in addition to those in OMIP tables),ocean_daily,ssv
+Ocean variables (in addition to those in OMIP tables),ocean_dailyz,so
+Ocean variables (in addition to those in OMIP tables),ocean_dailyz,thetao
+Ocean variables (in addition to those in OMIP tables),ocean_dailyz,uo
+Ocean variables (in addition to those in OMIP tables),ocean_dailyz,vo
+Ocean variables (in addition to those in OMIP tables),ocean_dailyz,volcello
+Ocean variables (in addition to those in OMIP tables),ocean_monthly,MLD_003
+Ocean variables (in addition to those in OMIP tables),ocean_monthly,MLD_003_max
+Ocean variables (in addition to those in OMIP tables),ocean_monthly,MLD_003_min
+Ocean variables (in addition to those in OMIP tables),ocean_monthly,MLD_EN1
+Ocean variables (in addition to those in OMIP tables),ocean_monthly,MLD_EN1_max
+Ocean variables (in addition to those in OMIP tables),ocean_monthly,MLD_EN1_min
+Ocean variables (in addition to those in OMIP tables),ocean_monthly,MLD_restrat
+Ocean variables (in addition to those in OMIP tables),ocean_monthly,MSTAR
+Ocean variables (in addition to those in OMIP tables),ocean_monthly,rsdo
+Ocean variables (in addition to those in OMIP tables),ocean_monthly,speed
+Ocean variables (in addition to those in OMIP tables),ocean_monthly,udml_restrat
+Ocean variables (in addition to those in OMIP tables),ocean_monthly,uml_restrat
+Ocean variables (in addition to those in OMIP tables),ocean_monthly,vdml_restrat
+Ocean variables (in addition to those in OMIP tables),ocean_monthly,vml_restrat
+Ocean variables (in addition to those in OMIP tables),ocean_monthlyz,rhoinsitu
+Ocean variables (in addition to those in OMIP tables),ocean_monthlyz,rhopot0
+Cobalt 3D variables,cobalt_3d,calc
+Cobalt 3D variables,cobalt_3d,chl
+Cobalt 3D variables,cobalt_3d,chl_Di
+Cobalt 3D variables,cobalt_3d,chl_Lg
+Cobalt 3D variables,cobalt_3d,chl_Md
+Cobalt 3D variables,cobalt_3d,chl_Sm
+Cobalt 3D variables,cobalt_3d,co3
+Cobalt 3D variables,cobalt_3d,dissic
+Cobalt 3D variables,cobalt_3d,dissoc
+Cobalt 3D variables,cobalt_3d,fed
+Cobalt 3D variables,cobalt_3d,fedet
+Cobalt 3D variables,cobalt_3d,feprime
+Cobalt 3D variables,cobalt_3d,htotal
+Cobalt 3D variables,cobalt_3d,irr_inst
+Cobalt 3D variables,cobalt_3d,irr_mix
+Cobalt 3D variables,cobalt_3d,irrlim_Di
+Cobalt 3D variables,cobalt_3d,irrlim_Lg
+Cobalt 3D variables,cobalt_3d,irrlim_Md
+Cobalt 3D variables,cobalt_3d,irrlim_Sm
+Cobalt 3D variables,cobalt_3d,mu_Di
+Cobalt 3D variables,cobalt_3d,mu_Lg
+Cobalt 3D variables,cobalt_3d,mu_Md
+Cobalt 3D variables,cobalt_3d,mu_Sm
+Cobalt 3D variables,cobalt_3d,nbact
+Cobalt 3D variables,cobalt_3d,ndet
+Cobalt 3D variables,cobalt_3d,ndi
+Cobalt 3D variables,cobalt_3d,nh4
+Cobalt 3D variables,cobalt_3d,nlg
+Cobalt 3D variables,cobalt_3d,nlgz
+Cobalt 3D variables,cobalt_3d,nmd
+Cobalt 3D variables,cobalt_3d,nmdz
+Cobalt 3D variables,cobalt_3d,no3
+Cobalt 3D variables,cobalt_3d,nsm
+Cobalt 3D variables,cobalt_3d,nsmz
+Cobalt 3D variables,cobalt_3d,o2
+Cobalt 3D variables,cobalt_3d,o2max
+Cobalt 3D variables,cobalt_3d,o2min
+Cobalt 3D variables,cobalt_3d,omega_arag
+Cobalt 3D variables,cobalt_3d,omega_calc
+Cobalt 3D variables,cobalt_3d,pdi
+Cobalt 3D variables,cobalt_3d,plg
+Cobalt 3D variables,cobalt_3d,pmd
+Cobalt 3D variables,cobalt_3d,po4
+Cobalt 3D variables,cobalt_3d,psm
+Cobalt 3D variables,cobalt_3d,q_p_2_n_Di
+Cobalt 3D variables,cobalt_3d,q_p_2_n_Lg
+Cobalt 3D variables,cobalt_3d,q_p_2_n_Md
+Cobalt 3D variables,cobalt_3d,q_p_2_n_Sm
+Cobalt 3D variables,cobalt_3d,si
+Cobalt 3D variables,cobalt_3d,silg
+Cobalt 3D variables,cobalt_3d,simd
+Cobalt 3D variables,cobalt_3d,talk
+Cobalt 3D variables,cobalt_3d,theta_Di
+Cobalt 3D variables,cobalt_3d,theta_Lg
+Cobalt 3D variables,cobalt_3d,theta_Md
+Cobalt 3D variables,cobalt_3d,theta_Sm
+Cobalt 3D variables,cobalt_3d,vmove_Di
+Cobalt 3D variables,cobalt_3d,vmove_Lg
+Cobalt 3D variables,cobalt_3d,vmove_Md
+Cobalt 3D variables,cobalt_3d,vmove_Sm
+Cobalt 3D variables,cobalt_3d,volcello
+Cobalt 3D variables,cobalt_3d,zmeso
+Cobalt 3D variables,cobalt_3d,zmicro
+COBALT variables related to surface boundary processes,cobalt_surface,dep_dry_fed
+COBALT variables related to surface boundary processes,cobalt_surface,dep_dry_lith
+COBALT variables related to surface boundary processes,cobalt_surface,dep_dry_nh4
+COBALT variables related to surface boundary processes,cobalt_surface,dep_dry_no3
+COBALT variables related to surface boundary processes,cobalt_surface,dep_dry_po4
+COBALT variables related to surface boundary processes,cobalt_surface,dep_wet_fed
+COBALT variables related to surface boundary processes,cobalt_surface,dep_wet_lith
+COBALT variables related to surface boundary processes,cobalt_surface,dep_wet_nh4
+COBALT variables related to surface boundary processes,cobalt_surface,dep_wet_no3
+COBALT variables related to surface boundary processes,cobalt_surface,dic_csurf
+COBALT variables related to surface boundary processes,cobalt_surface,dic_deltap
+COBALT variables related to surface boundary processes,cobalt_surface,dic_kw
+COBALT variables related to surface boundary processes,cobalt_surface,dic_sc_no
+COBALT variables related to surface boundary processes,cobalt_surface,dic_stf_gas
+COBALT variables related to surface boundary processes,cobalt_surface,nh4_stf
+COBALT variables related to surface boundary processes,cobalt_surface,o2_alpha
+COBALT variables related to surface boundary processes,cobalt_surface,o2_csurf
+COBALT variables related to surface boundary processes,cobalt_surface,o2_deltap
+COBALT variables related to surface boundary processes,cobalt_surface,o2_kw
+COBALT variables related to surface boundary processes,cobalt_surface,o2_sc_no
+COBALT variables related to surface boundary processes,cobalt_surface,o2_stf_gas
+COBALT variables related to surface boundary processes,cobalt_surface,pco2surf
+COBALT variables related to surface boundary processes,cobalt_surface,runoff_flux_alk
+COBALT variables related to surface boundary processes,cobalt_surface,runoff_flux_dic
+COBALT variables related to surface boundary processes,cobalt_surface,runoff_flux_fed
+COBALT variables related to surface boundary processes,cobalt_surface,runoff_flux_ldon
+COBALT variables related to surface boundary processes,cobalt_surface,runoff_flux_ldop
+COBALT variables related to surface boundary processes,cobalt_surface,runoff_flux_lith
+COBALT variables related to surface boundary processes,cobalt_surface,runoff_flux_ndet
+COBALT variables related to surface boundary processes,cobalt_surface,runoff_flux_no3
+COBALT variables related to surface boundary processes,cobalt_surface,runoff_flux_pdet
+COBALT variables related to surface boundary processes,cobalt_surface,runoff_flux_po4
+COBALT variables related to surface boundary processes,cobalt_surface,runoff_flux_sldon
+COBALT variables related to surface boundary processes,cobalt_surface,runoff_flux_sldop
+COBALT variables related to surface boundary processes,cobalt_surface,runoff_flux_srdon
+COBALT variables related to surface boundary processes,cobalt_surface,runoff_flux_srdop
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_co3_ion
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_co3_sol_arag
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_co3_sol_calc
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_def_fe_di
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_def_fe_lgp
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_def_fe_mdp
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_def_fe_smp
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_felim_di
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_felim_lgp
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_felim_mdp
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_felim_smp
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_irrlim_di
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_irrlim_lgp
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_irrlim_mdp
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_irrlim_smp
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_mu_di
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_mu_lgp
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_mu_mdp
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_mu_smp
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_nh4lim_lgp
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_nh4lim_mdp
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_nh4lim_smp
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_no3
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_no3lim_lgp
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_no3lim_mdp
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_no3lim_smp
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_po4
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_po4lim_di
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_po4lim_lgp
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_po4lim_mdp
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_po4lim_smp
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_q_fe_2_n_di
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_q_fe_2_n_lgp
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_q_fe_2_n_mdp
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_q_fe_2_n_smp
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_sio4
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_theta_di
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_theta_lgp
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_theta_mdp
+COBALT variables related to surface boundary processes,cobalt_surface,sfc_theta_smp
+COBALT variables related to bottom boundary processes,cobalt_bottom,btm_co3_ion
+COBALT variables related to bottom boundary processes,cobalt_bottom,btm_co3_sol_arag
+COBALT variables related to bottom boundary processes,cobalt_bottom,btm_co3_sol_calc
+COBALT variables related to bottom boundary processes,cobalt_bottom,btm_htotal
+COBALT variables related to bottom boundary processes,cobalt_bottom,btm_o2
+COBALT variables related to bottom boundary processes,cobalt_bottom,btm_temp
+COBALT variables related to bottom boundary processes,cobalt_bottom,cased
+COBALT variables related to bottom boundary processes,cobalt_bottom,cased_redis_coef
+COBALT variables related to bottom boundary processes,cobalt_bottom,cased_redis_delz
+COBALT variables related to bottom boundary processes,cobalt_bottom,fcadet_arag_btm
+COBALT variables related to bottom boundary processes,cobalt_bottom,fcadet_calc_btm
+COBALT variables related to bottom boundary processes,cobalt_bottom,fcased_burial
+COBALT variables related to bottom boundary processes,cobalt_bottom,fcased_redis
+COBALT variables related to bottom boundary processes,cobalt_bottom,fcased_redis_surfresp
+COBALT variables related to bottom boundary processes,cobalt_bottom,ffe_sed
+COBALT variables related to bottom boundary processes,cobalt_bottom,ffedet_btm
+COBALT variables related to bottom boundary processes,cobalt_bottom,ffedi_btm
+COBALT variables related to bottom boundary processes,cobalt_bottom,ffelg_btm
+COBALT variables related to bottom boundary processes,cobalt_bottom,ffemd_btm
+COBALT variables related to bottom boundary processes,cobalt_bottom,ffetot_btm
+COBALT variables related to bottom boundary processes,cobalt_bottom,flithdet_btm
+COBALT variables related to bottom boundary processes,cobalt_bottom,fndet_btm
+COBALT variables related to bottom boundary processes,cobalt_bottom,fndi_btm
+COBALT variables related to bottom boundary processes,cobalt_bottom,fnfeso4red_sed
+COBALT variables related to bottom boundary processes,cobalt_bottom,fnlg_btm
+COBALT variables related to bottom boundary processes,cobalt_bottom,fnmd_btm
+COBALT variables related to bottom boundary processes,cobalt_bottom,fno3denit_sed
+COBALT variables related to bottom boundary processes,cobalt_bottom,fnoxic_sed
+COBALT variables related to bottom boundary processes,cobalt_bottom,fnso4red_sed
+COBALT variables related to bottom boundary processes,cobalt_bottom,fntot_btm
+COBALT variables related to bottom boundary processes,cobalt_bottom,fpdet_btm
+COBALT variables related to bottom boundary processes,cobalt_bottom,fpdi_btm
+COBALT variables related to bottom boundary processes,cobalt_bottom,fplg_btm
+COBALT variables related to bottom boundary processes,cobalt_bottom,fpmd_btm
+COBALT variables related to bottom boundary processes,cobalt_bottom,fptot_btm
+COBALT variables related to bottom boundary processes,cobalt_bottom,fsidet_btm
+COBALT variables related to bottom boundary processes,cobalt_bottom,fsilg_btm
+COBALT variables related to bottom boundary processes,cobalt_bottom,fsimd_btm
+Downward fluxes at 100 meters,cobalt_down100,fcadet_arag_100
+Downward fluxes at 100 meters,cobalt_down100,fcadet_calc_100
+Downward fluxes at 100 meters,cobalt_down100,ffedet_100
+Downward fluxes at 100 meters,cobalt_down100,flithdet_100
+Downward fluxes at 100 meters,cobalt_down100,fndet_100
+Downward fluxes at 100 meters,cobalt_down100,fntot_100
+Downward fluxes at 100 meters,cobalt_down100,fpdet_100
+Downward fluxes at 100 meters,cobalt_down100,fptot_100
+Downward fluxes at 100 meters,cobalt_down100,fsidet_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jaggloss_nlgp_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jaggloss_nmdp_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jaggloss_nsmp_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jexuloss_ndi_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jexuloss_nlgp_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jexuloss_nmdp_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jexuloss_nsmp_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jhploss_nlgz_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jhploss_nmdz_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jingest_n_hp_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jingest_n_nlgz_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jingest_n_nmdz_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jingest_n_nsmz_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jmortloss_ndi_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jmortloss_nlgp_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jmortloss_nmdp_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jmortloss_nsmp_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jprod_cadet_arag_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jprod_cadet_calc_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jprod_don_nmdz_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jprod_don_nsmz_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jprod_lithdet_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jprod_mesozoo_200
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jprod_nbact_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jprod_ndet_hp_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jprod_ndet_nlgz_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jprod_ndet_nmdz_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jprod_ndi_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jprod_ndi_n2_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jprod_ndi_new_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jprod_nlgp_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jprod_nlgp_new_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jprod_nlgz_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jprod_nmdp_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jprod_nmdp_new_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jprod_nmdz_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jprod_nsmp_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jprod_nsmp_new_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jprod_nsmz_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jprod_sidet_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jremin_n_hp_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jremin_n_nbact_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jremin_n_nlgz_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jremin_n_nmdz_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jremin_n_nsmz_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jremin_ndet_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,juptake_ldon_nbact_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jvirloss_nbact_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jvirloss_nlgp_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jvirloss_nmdp_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jvirloss_nsmp_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jzloss_nbact_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jzloss_ndi_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jzloss_nlgp_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jzloss_nmdp_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jzloss_nmdz_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jzloss_nsmp_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,jzloss_nsmz_100
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,wc_vert_int_chemoautopp
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,wc_vert_int_jdiss_cadet
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,wc_vert_int_jdiss_sidet
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,wc_vert_int_jno3denit
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,wc_vert_int_jo2resp
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,wc_vert_int_jprod_cadet
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,wc_vert_int_jprod_n2amx
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,wc_vert_int_jprod_nh4
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,wc_vert_int_jprod_no3nitrif
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,wc_vert_int_juptake_nh4
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,wc_vert_int_juptake_no3
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,wc_vert_int_net_phyto_resp
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,wc_vert_int_nfix
+"COBALT integrated flux variables (i.e., related to exchange between state variables), mostly integrated over the topp 100m",cobalt_intflux,wc_vert_int_npp
+CMIP6 OMIP biogeochemistry (Omon: 2-D Marine Biogeochemical Surface Tracer Fields),cobalt_omip_omon1,aragos
+CMIP6 OMIP biogeochemistry (Omon: 2-D Marine Biogeochemical Surface Tracer Fields),cobalt_omip_omon1,baccos
+CMIP6 OMIP biogeochemistry (Omon: 2-D Marine Biogeochemical Surface Tracer Fields),cobalt_omip_omon1,bfeos
+CMIP6 OMIP biogeochemistry (Omon: 2-D Marine Biogeochemical Surface Tracer Fields),cobalt_omip_omon1,bsios
+CMIP6 OMIP biogeochemistry (Omon: 2-D Marine Biogeochemical Surface Tracer Fields),cobalt_omip_omon1,calcos
+CMIP6 OMIP biogeochemistry (Omon: 2-D Marine Biogeochemical Surface Tracer Fields),cobalt_omip_omon1,chldiatos
+CMIP6 OMIP biogeochemistry (Omon: 2-D Marine Biogeochemical Surface Tracer Fields),cobalt_omip_omon1,chldiazos
+CMIP6 OMIP biogeochemistry (Omon: 2-D Marine Biogeochemical Surface Tracer Fields),cobalt_omip_omon1,chlmiscos
+CMIP6 OMIP biogeochemistry (Omon: 2-D Marine Biogeochemical Surface Tracer Fields),cobalt_omip_omon1,chlos
+CMIP6 OMIP biogeochemistry (Omon: 2-D Marine Biogeochemical Surface Tracer Fields),cobalt_omip_omon1,chlpicoos
+CMIP6 OMIP biogeochemistry (Omon: 2-D Marine Biogeochemical Surface Tracer Fields),cobalt_omip_omon1,co3os
+CMIP6 OMIP biogeochemistry (Omon: 2-D Marine Biogeochemical Surface Tracer Fields),cobalt_omip_omon1,co3sataragos
+CMIP6 OMIP biogeochemistry (Omon: 2-D Marine Biogeochemical Surface Tracer Fields),cobalt_omip_omon1,co3satcalcos
+CMIP6 OMIP biogeochemistry (Omon: 2-D Marine Biogeochemical Surface Tracer Fields),cobalt_omip_omon1,detocos
+CMIP6 OMIP biogeochemistry (Omon: 2-D Marine Biogeochemical Surface Tracer Fields),cobalt_omip_omon1,dfeos
+CMIP6 OMIP biogeochemistry (Omon: 2-D Marine Biogeochemical Surface Tracer Fields),cobalt_omip_omon1,dissicos
+CMIP6 OMIP biogeochemistry (Omon: 2-D Marine Biogeochemical Surface Tracer Fields),cobalt_omip_omon1,dissocos
+CMIP6 OMIP biogeochemistry (Omon: 2-D Marine Biogeochemical Surface Tracer Fields),cobalt_omip_omon1,nh4os
+CMIP6 OMIP biogeochemistry (Omon: 2-D Marine Biogeochemical Surface Tracer Fields),cobalt_omip_omon1,no3os
+CMIP6 OMIP biogeochemistry (Omon: 2-D Marine Biogeochemical Surface Tracer Fields),cobalt_omip_omon1,o2os
+CMIP6 OMIP biogeochemistry (Omon: 2-D Marine Biogeochemical Surface Tracer Fields),cobalt_omip_omon1,o2satos
+CMIP6 OMIP biogeochemistry (Omon: 2-D Marine Biogeochemical Surface Tracer Fields),cobalt_omip_omon1,phos
+CMIP6 OMIP biogeochemistry (Omon: 2-D Marine Biogeochemical Surface Tracer Fields),cobalt_omip_omon1,phycos
+CMIP6 OMIP biogeochemistry (Omon: 2-D Marine Biogeochemical Surface Tracer Fields),cobalt_omip_omon1,phydiatos
+CMIP6 OMIP biogeochemistry (Omon: 2-D Marine Biogeochemical Surface Tracer Fields),cobalt_omip_omon1,phydiazos
+CMIP6 OMIP biogeochemistry (Omon: 2-D Marine Biogeochemical Surface Tracer Fields),cobalt_omip_omon1,phyfeos
+CMIP6 OMIP biogeochemistry (Omon: 2-D Marine Biogeochemical Surface Tracer Fields),cobalt_omip_omon1,phymiscos
+CMIP6 OMIP biogeochemistry (Omon: 2-D Marine Biogeochemical Surface Tracer Fields),cobalt_omip_omon1,phynos
+CMIP6 OMIP biogeochemistry (Omon: 2-D Marine Biogeochemical Surface Tracer Fields),cobalt_omip_omon1,phypicoos
+CMIP6 OMIP biogeochemistry (Omon: 2-D Marine Biogeochemical Surface Tracer Fields),cobalt_omip_omon1,phypos
+CMIP6 OMIP biogeochemistry (Omon: 2-D Marine Biogeochemical Surface Tracer Fields),cobalt_omip_omon1,physios
+CMIP6 OMIP biogeochemistry (Omon: 2-D Marine Biogeochemical Surface Tracer Fields),cobalt_omip_omon1,po4os
+CMIP6 OMIP biogeochemistry (Omon: 2-D Marine Biogeochemical Surface Tracer Fields),cobalt_omip_omon1,ponos
+CMIP6 OMIP biogeochemistry (Omon: 2-D Marine Biogeochemical Surface Tracer Fields),cobalt_omip_omon1,popos
+CMIP6 OMIP biogeochemistry (Omon: 2-D Marine Biogeochemical Surface Tracer Fields),cobalt_omip_omon1,sios
+CMIP6 OMIP biogeochemistry (Omon: 2-D Marine Biogeochemical Surface Tracer Fields),cobalt_omip_omon1,talkos
+CMIP6 OMIP biogeochemistry (Omon: 2-D Marine Biogeochemical Surface Tracer Fields),cobalt_omip_omon1,zmesoos
+CMIP6 OMIP biogeochemistry (Omon: 2-D Marine Biogeochemical Surface Tracer Fields),cobalt_omip_omon1,zmicroos
+CMIP6 OMIP biogeochemistry (Omon: 2-D Marine Biogeochemical Surface Tracer Fields),cobalt_omip_omon1,zoocos
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,dpco2
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,dpo2
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,eparag100
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,epc100
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,epcalc100
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,epfe100
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,epn100
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,epp100
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,epsi100
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,fgco2
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,fgo2
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,frfe
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,fric
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,frn
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,froc
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,fsfe
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,fsn
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,icfriver
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,intdic
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,intdoc
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,intparag
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,intpbfe
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,intpbn
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,intpbp
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,intpbsi
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,intpcalcite
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,intpn2
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,intpoc
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,intpp
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,intppdiat
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,intppdiaz
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,intppmisc
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,intppnitrate
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,intpppico
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,limfediat
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,limfediaz
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,limfemisc
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,limfepico
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,limirrdiat
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,limirrdiaz
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,limirrmisc
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,limirrpico
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,limndiat
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,limnmisc
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,limnpico
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,limpdiat
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,limpdiaz
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,limpmisc
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,limppico
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,ocfriver
+"CMIP6 OMIP biogeochemistry (Omon: Additional 2-D Marine Biogeochemical Fields (e.g. vertically integrated, 100m, etc)  )",cobalt_omip_omon2,spco2
+Extra heat flux terms beyond Table K3 from CMIP6/OMIP,ocean_heatflux,Heat_PmE
+Extra heat flux terms beyond Table K3 from CMIP6/OMIP,ocean_heatflux,LwLatSens
+Extra heat flux terms beyond Table K3 from CMIP6/OMIP,ocean_heatflux,heat_content_cond
+Extra heat flux terms beyond Table K3 from CMIP6/OMIP,ocean_heatflux,heat_content_fprec
+Extra heat flux terms beyond Table K3 from CMIP6/OMIP,ocean_heatflux,heat_content_massin
+Extra heat flux terms beyond Table K3 from CMIP6/OMIP,ocean_heatflux,heat_content_massout
+Extra heat flux terms beyond Table K3 from CMIP6/OMIP,ocean_heatflux,heat_content_surfwater
+Extra heat flux terms beyond Table K3 from CMIP6/OMIP,ocean_heatflux,net_heat_coupler
+Extra mass flux information beyond CMIP6/OMIP Table K1,ocean_massflux,net_massin
+Extra mass flux information beyond CMIP6/OMIP Table K2,ocean_massflux,net_massout
+Extra mechanical forcing beyond CMIP6/OMIP Table K4,ocean_mechfrc,ustar
+CMIP6/OMIP Table J1: in support of mass transport through straits,ocean_omip_j1,umo_2d
+CMIP6/OMIP Table J1: in support of mass transport through straits,ocean_omip_j1,vmo_2d
+CMIP6/OMIP Table K1: surface mass fluxes,ocean_omip_k1,evs
+CMIP6/OMIP Table K1: surface mass fluxes,ocean_omip_k1,ficeberg
+CMIP6/OMIP Table K1: surface mass fluxes,ocean_omip_k1,friver
+CMIP6/OMIP Table K1: surface mass fluxes,ocean_omip_k1,fsitherm
+CMIP6/OMIP Table K1: surface mass fluxes,ocean_omip_k1,prlq
+CMIP6/OMIP Table K1: surface mass fluxes,ocean_omip_k1,prsn
+CMIP6/OMIP Table K1: surface mass fluxes,ocean_omip_k1,wfo
+CMIP6/OMIP Table K2: surface salt fluxes,ocean_omip_k2,sfdsi
+CMIP6/OMIP Table K3: boundary heat fluxes,ocean_omip_k3,hfds
+CMIP6/OMIP Table K3: boundary heat fluxes,ocean_omip_k3,hfevapds
+CMIP6/OMIP Table K3: boundary heat fluxes,ocean_omip_k3,hfibthermds
+CMIP6/OMIP Table K3: boundary heat fluxes,ocean_omip_k3,hflso
+CMIP6/OMIP Table K3: boundary heat fluxes,ocean_omip_k3,hfrainds
+CMIP6/OMIP Table K3: boundary heat fluxes,ocean_omip_k3,hfrunoffds
+CMIP6/OMIP Table K3: boundary heat fluxes,ocean_omip_k3,hfsifrazil
+CMIP6/OMIP Table K3: boundary heat fluxes,ocean_omip_k3,hfsnthermds
+CMIP6/OMIP Table K3: boundary heat fluxes,ocean_omip_k3,hfsso
+CMIP6/OMIP Table K3: boundary heat fluxes,ocean_omip_k3,rlntds
+CMIP6/OMIP Table K3: boundary heat fluxes,ocean_omip_k3,rsdo
+CMIP6/OMIP Table K3: boundary heat fluxes,ocean_omip_k3,rsntds
+CMIP6/OMIP Table K4: boundary momentum fluxes,ocean_omip_k4,tauuo
+CMIP6/OMIP Table K4: boundary momentum fluxes,ocean_omip_k4,tauvo
+TODO: other variables that weren't in the diag_tables I analyzed and still need to be properly categorized,,CALVING
+TODO: other variables that weren't in the diag_tables I analyzed and still need to be properly categorized,,CALVING_HFLX
+TODO: other variables that weren't in the diag_tables I analyzed and still need to be properly categorized,,btm_co3_ion
+TODO: other variables that weren't in the diag_tables I analyzed and still need to be properly categorized,,btm_co3_ion
+TODO: other variables that weren't in the diag_tables I analyzed and still need to be properly categorized,,btm_co3_sol_arag
+TODO: other variables that weren't in the diag_tables I analyzed and still need to be properly categorized,,btm_co3_sol_arag
+TODO: other variables that weren't in the diag_tables I analyzed and still need to be properly categorized,,btm_htotal
+TODO: other variables that weren't in the diag_tables I analyzed and still need to be properly categorized,,btm_htotal
+TODO: other variables that weren't in the diag_tables I analyzed and still need to be properly categorized,,btm_o2
+TODO: other variables that weren't in the diag_tables I analyzed and still need to be properly categorized,,btm_o2
+TODO: other variables that weren't in the diag_tables I analyzed and still need to be properly categorized,,dissicos
+TODO: other variables that weren't in the diag_tables I analyzed and still need to be properly categorized,,epc100
+TODO: other variables that weren't in the diag_tables I analyzed and still need to be properly categorized,,jprod_ndi_new_100
+TODO: other variables that weren't in the diag_tables I analyzed and still need to be properly categorized,,jprod_nlgp_new_100
+TODO: other variables that weren't in the diag_tables I analyzed and still need to be properly categorized,,jprod_nmdp_new_100
+TODO: other variables that weren't in the diag_tables I analyzed and still need to be properly categorized,,jprod_nsmp_new_100
+TODO: other variables that weren't in the diag_tables I analyzed and still need to be properly categorized,,nlgz_100
+TODO: other variables that weren't in the diag_tables I analyzed and still need to be properly categorized,,nmdz_100
+TODO: other variables that weren't in the diag_tables I analyzed and still need to be properly categorized,,no3os
+TODO: other variables that weren't in the diag_tables I analyzed and still need to be properly categorized,,nsmz_100
+TODO: other variables that weren't in the diag_tables I analyzed and still need to be properly categorized,,pco2surf
+TODO: other variables that weren't in the diag_tables I analyzed and still need to be properly categorized,,phos
+TODO: other variables that weren't in the diag_tables I analyzed and still need to be properly categorized,,po4os
+TODO: other variables that weren't in the diag_tables I analyzed and still need to be properly categorized,,sfc_co3_ion
+TODO: other variables that weren't in the diag_tables I analyzed and still need to be properly categorized,,sfc_co3_sol_arag
+TODO: other variables that weren't in the diag_tables I analyzed and still need to be properly categorized,,sios
+TODO: other variables that weren't in the diag_tables I analyzed and still need to be properly categorized,,talkos
+TODO: other variables that weren't in the diag_tables I analyzed and still need to be properly categorized,,wc_vert_int_npp

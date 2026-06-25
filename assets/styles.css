@@ -1,0 +1,43 @@
+/* assets/style.css */
+
+.rag-green {
+    background-color: #d4edda !important;  /* Light green background */
+    color: #155724 !important;             /* Dark green text */
+    font-weight: 500;
+}
+
+.rag-red {
+    background-color: #f8d7da !important;   /* Light red background */
+    color: #721c24 !important;              /* Dark red text */
+    font-weight: 500;
+}
+
+.rag-green a {
+    color: inherit !important;
+    text-decoration: underline;
+}
+
+/* Pastel Peach Theme */
+.nep-header-style {
+    background-color: #FFE5D9 !important; /* Soft pastel peach */
+    color: #4A3E3D !important;            /* Dark slate brown for high readability */
+    font-weight: 600;
+    border-bottom: 2px solid #FCD2C1 !important; /* Slightly darker peach accent border */
+}
+
+/* Pastel Lavender Theme */
+.nwa-header-style {
+    background-color: #E8E8F8 !important;  /* Soft pastel lavender */
+    color: #3D3D4A !important;             /* Dark slate purple for high readability */
+    font-weight: 600;
+    border-bottom: 2px solid #D1D1ED !important; /* Slightly darker lavender accent border */
+}
+
+/* Optional: Smooth hover effect for the headers */
+.nep-header-style:hover {
+    background-color: #FCD2C1 !important; /* Deepens slightly on hover */
+}
+
+.nwa-header-style:hover {
+    background-color: #D1D1ED !important; /* Deepens slightly on hover */
+}
