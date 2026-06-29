@@ -19,7 +19,6 @@ server = app.server
 
 ARRAYLAKE_API_KEY = os.getenv("ARRAYLAKE_TOKEN")
 client = Client(token=ARRAYLAKE_API_KEY)
-client.login()
 org = 'NOAA-PMEL'
 
 # category_df = pd.read_csv("cefi_vars.csv")
