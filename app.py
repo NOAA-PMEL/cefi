@@ -9,8 +9,9 @@ import plotly.graph_objects as go
 from dash import Dash, Input, Output, State, ctx, dcc, no_update, html
 import xarray as xr
 import zarr
+from dash_embedded import Embeddable
 
-app = Dash(__name__)
+app = Dash(__name__, plugins=[Embeddable(origins=["https://noaaroland.github.io/cefi-cookbook/"])],)
 server = app.server
 
 ARRAYLAKE_API_KEY = os.getenv("ARRAYLAKE_TOKEN")

@@ -1,10 +1,11 @@
 --extra-index-url https://dash-temp.pmel.noaa.gov/packages
-dash==3.2.0
-plotly==6.2.0
-pandas==2.3.1
-dash-design-kit==2.2.2
-gunicorn==23.0.0
-dash_ag_grid==32.3.1
+dash
+dash-enterprise-libraries
+plotly
+pandas
+dash-design-kit
+gunicorn
+dash_ag_grid
 arraylake
 xarray
 cf-xarray
