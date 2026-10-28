@@ -11,7 +11,7 @@ import xarray as xr
 import zarr
 from dash_embedded import Embeddable
 
-app = Dash(__name__, plugins=[Embeddable(origins=["https://noaaroland.github.io/cefi-cookbook/"])],)
+app = Dash(__name__, plugins=[Embeddable(origins=["https://noaaroland.github.io/cefi-cookbook"])],)
 server = app.server
 
 ARRAYLAKE_API_KEY = os.getenv("ARRAYLAKE_TOKEN")
