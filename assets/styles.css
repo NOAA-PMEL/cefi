@@ -25,6 +25,14 @@
     border-bottom: 2px solid #FCD2C1 !important; /* Slightly darker peach accent border */
 }
 
+/* baby blue */
+.pci-header-style {
+    background-color: #DDE2F0 !important; /* Soft pastel baby blue */
+    color: #2B3342 !important;            /* Dark slate navy for high readability */
+    font-weight: 600;
+    border-bottom: 2px solid #B0C2DE !important; /* Slightly darker blue accent border */
+}
+
 /* Pastel Lavender Theme */
 .nwa-header-style {
     background-color: #E8E8F8 !important;  /* Soft pastel lavender */
