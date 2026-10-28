@@ -10,9 +10,14 @@ from dash import Dash, Input, Output, State, ctx, dcc, no_update, html
 import xarray as xr
 import zarr
 from dash_embedded import Embeddable
+from flask_cors import CORS 
 
-app = Dash(__name__, plugins=[Embeddable(origins=["https://noaaroland.github.io/cefi-cookbook"])],)
+host_origin = "https://noaaroland.github.io"
+
+app = Dash(__name__, plugins=[Embeddable(origins=["host_origin"])],)
 server = app.server
+
+CORS(server, resources={r"/*": {"origins": host_origin}})
 
 ARRAYLAKE_API_KEY = os.getenv("ARRAYLAKE_TOKEN")
 client = Client(token=ARRAYLAKE_API_KEY)

@@ -12,3 +12,4 @@ cf-xarray
 netcdf4
 icechunk
 openpyxl
+flask-cors
