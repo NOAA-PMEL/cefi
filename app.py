@@ -7,17 +7,11 @@ import dash_design_kit as ddk
 import pandas as pd
 import plotly.graph_objects as go
 from dash import Dash, Input, Output, State, ctx, dcc, no_update, html, get_asset_url
-import xarray as xr
 import zarr
-from dash_embedded import Embeddable
-from flask_cors import CORS 
+import xarray as xr
 
-host_origin = "https://noaaroland.github.io"
-
-app = Dash(__name__, plugins=[Embeddable(origins=["host_origin"])],)
+app = Dash(__name__,)
 server = app.server
-
-CORS(server, resources={r"/*": {"origins": host_origin}})
 
 ARRAYLAKE_API_KEY = os.getenv("ARRAYLAKE_TOKEN")
 client = Client(token=ARRAYLAKE_API_KEY)
@@ -439,21 +433,6 @@ for col in df.columns:
 # ==========================================
 # 3. LAYOUT & UI COMPONENTS
 # ==========================================
-
-blank_map = go.Figure(go.Scattermap(lat=[0], lon=[0], marker=dict(opacity=0)))
-blank_map.update_layout(
-    height=1250,
-    margin={"r": 0, "t": 0, "l": 0, "b": 0},
-    map_style="white-bg",
-    map_zoom=2,
-    map_center={"lat": 0, "lon": 0},
-    map_layers=[{
-        "below": 'traces',
-        "sourcetype": "raster",
-        "sourceattribution": "&nbsp;GEBCO &amp; NCEI&nbsp;",
-        "source": ['https://tiles.arcgis.com/tiles/C8EMgrsFcRFL6LrL/arcgis/rest/services/GEBCO_basemap_NCEI/MapServer/tile/{z}/{y}/{x}']
-    }]
-)
 
 months = [{'label': m, 'value': f"{i:02d}"} for i, m in enumerate(['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'], 1)]
 repo_options = [{'label': r, 'value': r} for r in sorted(df['repository'].unique())]
