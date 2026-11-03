@@ -6,7 +6,7 @@ import dash_ag_grid as dag
 import dash_design_kit as ddk
 import pandas as pd
 import plotly.graph_objects as go
-from dash import Dash, Input, Output, State, ctx, dcc, no_update, html
+from dash import Dash, Input, Output, State, ctx, dcc, no_update, html, get_asset_url
 import xarray as xr
 import zarr
 from dash_embedded import Embeddable
@@ -460,48 +460,71 @@ repo_options = [{'label': r, 'value': r} for r in sorted(df['repository'].unique
 grid_options = [{'label': g, 'value': g} for g in sorted(df['grid_type'].dropna().unique())]
 
 app.layout = ddk.App([
-
-        ddk.Card([
-            ddk.CardHeader(title="CEFI Data Available in Earthmover", style={
-                "textAlign": "left",
-                "fontSize": "28px",  # Adjust size as needed (e.g., '1.5rem', '22px')
-                "fontWeight": "bold",
+        ddk.Header(id='head',background_color="white", font_color="#003087", children=[
+            ddk.Logo(src=get_asset_url("noaa-logo-rgb-2022.png")),
+            ddk.Title("CEFI Earthmover Data Availability Matrix"),
+            html.Button(
+                "Help & Guide ❓",
+                id="open-help-btn",
+                n_clicks=0,
+                style={
+                    "marginLeft": "auto",
+                    "marginRight": "15px",
+                    "padding": "6px 14px",
+                    "borderRadius": "4px",
+                    "border": "none",
+                    "backgroundColor": "#0070ba",
+                    "color": "#ffffff",
+                    "fontWeight": "bold",
+                    "cursor": "pointer",
+                    "boxShadow": "0 2px 4px rgba(0,0,0,0.15)",
                 },
-                children=[
-                    html.Button(
-                        "Help & Guide ❓",
-                        id="open-help-btn",
-                        n_clicks=0,
-                        style={
-                            "marginLeft": "auto",
-                            "marginRight": "15px",
-                            "padding": "6px 14px",
-                            "borderRadius": "4px",
-                            "border": "none",
-                            "backgroundColor": "#0070ba",
-                            "color": "#ffffff",
-                            "fontWeight": "bold",
-                            "cursor": "pointer",
-                            "boxShadow": "0 2px 4px rgba(0,0,0,0.15)",
-                        },
-                    ),
-                ]
             ),
-            help_dialog,
-            dag.AgGrid(
-                id="compact-grid",
-                columnDefs=final_column_defs,
-                rowData=compact_row_data,
-                defaultColDef={"filter": "agTextColumnFilter"},
-                dashGridOptions={"rowSelection": "multiple", "pagination": True, "paginationAutoPageSize": True, "suppressColumnVirtualisation": True,},
-                columnSize="autoSize",
-                columnSizeOptions={
-                    "skipHeader": False,  # Ensures it accounts for header text length when calculation sizing
-                },
-                style={"height": "calc(100vh - 100px)"},
-            )
+        ]),
+        help_dialog,
+        dag.AgGrid(
+            id="compact-grid",
+            columnDefs=final_column_defs,
+            rowData=compact_row_data,
+            defaultColDef={"filter": "agTextColumnFilter"},
+            dashGridOptions={"rowSelection": "multiple", "pagination": True, "paginationAutoPageSize": True, "suppressColumnVirtualisation": True,},
+            columnSize="autoSize",
+            columnSizeOptions={
+                "skipHeader": False,  # Ensures it accounts for header text length when calculation sizing
+            },
+            style={"height": "calc(100vh - 100px)"},
+        ),
+        ddk.Footer(background_color="white", font_color="#003087", children=[                    
+            html.Hr(),
+            ddk.Block(children=[
+                ddk.Block(width=.1,children=[
+                    html.Img(
+                        src=app.get_asset_url('noaa-logo-rgb-2022.png'), 
+                        style={'height': '90px'}
+                    )
+                ]),
+                ddk.Block(width=.9, children=[
+                    html.Div(children=[
+                        dcc.Link('National Oceanic and Atmospheric Administration',
+                                href='https://www.noaa.gov/', style={'font-size': '.8em'}),
+                    ]),
+                    html.Div(children=[
+                        dcc.Link('Pacific Marine Environmental Laboratory',
+                                href='https://www.pmel.noaa.gov/',style={'font-size': '.8em'}),
+                    ]),
+                    html.Div(children=[
+                        dcc.Link('oar.pmel.webmaster@noaa.gov', href='mailto:oar.pmel.webmaster@noaa.gov', style={'font-size': '.8em'})
+                    ]),
+                    dcc.Link('DOC |', href='https://www.commerce.gov/', style={'font-size': '.8em'}),
+                    dcc.Link(' NOAA |', href='https://www.noaa.gov/', style={'font-size': '.8em'}),
+                    dcc.Link(' OAR |', href='https://www.research.noaa.gov/', style={'font-size': '.8em'}),
+                    dcc.Link(' PMEL |', href='https://www.pmel.noaa.gov/', style={'font-size': '.8em'}),
+                    dcc.Link(' Privacy Policy |', href='https://www.noaa.gov/disclaimer', style={'font-size': '.8em'}),
+                    dcc.Link(' Disclaimer |', href='https://www.noaa.gov/disclaimer',style={'font-size': '.8em'}),
+                    dcc.Link(' Accessibility', href='https://www.pmel.noaa.gov/accessibility',style={'font-size': '.8em'})
+                ]),   
+            ])
         ])
-        
 ])
 
 
