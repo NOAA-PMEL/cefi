@@ -98,12 +98,12 @@ The NOAA CEFI Earthmover Catalog provides direct access to high-resolution regio
 
 ### 1. Navigating the Availability Matrix
 
-The grid organizes model outputs hierarchically by **Region** (NEP, NWA, CPI), **Experiment** (hindcast, forecast, etc.), **Time Step** (monthly, daily, etc), and **Grid** (raw, regrid).
+The grid organizes model outputs hierarchically by **Regional Model** (NEP10k, NWA12, HIC6K), **Experiment** (hindcast, forecast, etc.), **Time Step** (monthly, daily, etc), and **Grid** (native, regrid).
 
-* **Folding / Collapsing Regions:** Click the less than chevron (`[<]`) on any top-level **Region** header to collapse all of its sub-columns into a single **Overview** badge.
-  * `✓ (N)` : The variable is present across *N* active model/frequency configurations in that region.
-  * `o`     : The variable is not available in that region.
-* **Expanding Regions:** Click the greater than chevron (`[>]`) on the region header to unfold the full breakdown of all the experiments and time steps.
+* **Folding / Collapsing Regional Models:** Click the less than chevron (`[<]`) on any top-level **Regional Model** header to collapse all of its sub-columns into a single **Overview** badge.
+  * `✓ (N)` : The variable is present across *N* active model/frequency configurations in that regional model.
+  * `o`     : The variable is not available in that regional model.
+* **Expanding Regions:** Click the greater than chevron (`[>]`) on the regional model header to unfold the full breakdown of all the experiments and time steps.
 * **Pinned Variables:** The first three columns (**Long Name**, **Short Name**, and **Units**) stay pinned to the left edge of your screen while you scroll across model runs and regions.
 * **Horizontal Scrolling:** The catalog extends off-screen to support multiple model grids. Scroll horizontally using your **trackpad (two-finger swipe)**, **Shift + Mouse Wheel**, or the horizontal scrollbar.
 * **Column Resizing:** Hover over the boundary between any two column headers until the cursor changes to a resize icon (`⟷`), then click and drag.
@@ -159,17 +159,18 @@ The grid organizes model outputs hierarchically by **Region** (NEP, NWA, CPI), *
 # ==========================================
 def resolve_grid_type(group_path: str, ds_attrs: dict, parent_attrs: dict = None) -> str:
     """
-    Normalizes grid_type to the top-level grid family ('raw', 'regrid')
+    Normalizes grid_type to the top-level grid family ('native', 'regrid')
     so that main, u_grid, and v_grid sub-groups fold into a single column.
     """
     parent_attrs = parent_attrs or {}
     
     # 1. Check child or parent dataset attributes
     raw_attr = ds_attrs.get("cefi_grid_type") or parent_attrs.get("cefi_grid_type")
+
     if raw_attr:
         clean_attr = str(raw_attr).strip().lower()
         if clean_attr.startswith("raw"):
-            return "raw"
+            return "native"
         if clean_attr.startswith("regrid"):
             return "regrid"
         return clean_attr.split('/')[0]
@@ -192,8 +193,6 @@ def build_earthmover_catalog(client, org: str):
     repos = client.list_repos(org)
     
     for repo in repos:
-        if 'cefi' not in repo.name:
-            continue
             
         print(f"\n📦 Processing Repository: {repo.name}")
         try:
@@ -213,6 +212,8 @@ def build_earthmover_catalog(client, org: str):
 
             for group_path in sorted(groups_with_arrays):
                 group_arg = group_path if group_path else None
+                if group_arg is None or 'static' in group_arg:
+                    continue
                 try:
                     ds = xr.open_zarr(session.store, group=group_arg)
                     
@@ -234,7 +235,13 @@ def build_earthmover_catalog(client, org: str):
                         da = ds[var_name]
                         long_name = da.attrs.get('long_name', var_name)
                         units = da.attrs.get('units', "n/a")
-
+                        cefi_region = merged_attrs.get("cefi_region", "empty")
+                        if cefi_region.startswith('nwa'):
+                            cefi_region = 'nwa12'
+                        elif cefi_region.startswith('nep'):
+                            cefi_region = 'nep10k'
+                        elif cefi_region.startswith('pci'):
+                            cefi_region = 'hic6k'
                         catalog_entries.append({
                             "long_name": long_name.strip() if isinstance(long_name, str) else long_name,
                             "short_name": var_name.strip() if isinstance(var_name, str) else var_name,
@@ -242,7 +249,7 @@ def build_earthmover_catalog(client, org: str):
                             "repository": repo.name,
                             "dataset_root": group_path,  # Keeps 'raw/main' or 'raw/u_grid' for tiling
                             "category": category_dict.get(var_name, "unknown"),
-                            "region": merged_attrs.get("cefi_region", "unknown"),
+                            "region": cefi_region,
                             "sub_domain": merged_attrs.get("cefi_subdomain", "unknown"),
                             "experiment_type": merged_attrs.get("cefi_experiment_type", "unknown"),
                             "experiment_name": merged_attrs.get("cefi_experiment_name", "unknown"), 
@@ -252,6 +259,7 @@ def build_earthmover_catalog(client, org: str):
                             "date_range": date_range,
                             "coordinates": str({name: coord.shape for name, coord in da.coords.items()})
                         })
+
                         print(f"      🔹 Cataloged: '{long_name}' ({var_name}) -> [{grid_type}] from '{group_path}'")
 
                 except Exception as grp_err:
@@ -389,7 +397,7 @@ def build_column_defs(columns, style_dict=None, open_by_default=True):
     return recurse(list(columns))
 
 
-header_style_classes = {"nep": "nep-header-style", "nwa": "nwa-header-style", "pci": "pci-header-style"}
+header_style_classes = {"nep10k": "nep-header-style", "nwa12": "nwa-header-style", "hic6k": "hic-header-style"}
 compact_column_defs = build_column_defs(final_table.columns, style_dict=header_style_classes)
 
 simple_col_defs = [
