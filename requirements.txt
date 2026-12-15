@@ -11,3 +11,6 @@ xarray
 cf-xarray
 netcdf4
 icechunk
+h5netcdf
+h5py
+s3fs

@@ -23,9 +23,10 @@ def get_s3_prefix(row: pd.Series, bucket: str = "noaa-oar-cefi-regional-mom6-pds
 
     region = REGION_TO_S3.get(row["region"], row["region"])
     grid = "regrid" if "regrid" in str(row["grid_type"]) else "raw"
+    sub_domain = "full_domain" if row['sub_domain'] == "full" else row["sub_domain"]
 
     return (
-        f"{bucket}/{region}/{row['sub_domain']}/"
+        f"{bucket}/{region}/{sub_domain}/"
         f"{row['experiment_type']}/{row['output_frequency']}/{grid}/{row['release']}"
     )
 
@@ -57,7 +58,10 @@ def verify_earthmover_data(
 
             try:
                 # Find matching NetCDF file(s) on S3 (handles both single monthly and sharded daily files)
-                s3_files = sorted(fs.glob(f"{prefix}/{var}.*.nc") or fs.glob(f"{prefix}/**/{var}.*.nc"))
+                glob_string1 = f"{prefix}/{var}.*.nc"
+                glob_string2 = f"{prefix}/**/{var}.*.nc"
+                print(f'Glob strings {glob_string1} and {glob_string2}')
+                s3_files = sorted(fs.glob(glob_string1) or fs.glob(glob_string2))
                 if not s3_files:
                     results.append({
                         "repository": repo_name,
